@@ -4,7 +4,7 @@ A web app that measures an organisation's **digital maturity across People, Proc
 shows where each department is strong or weak, and recommends a ranked roadmap with
 change-management steps and an ROI estimate.
 
-Built for the Digital Transformation-I final project (topic 7: Change Management Digital Maturity
+Built for the Digital Transformation-I final project (Change Management Digital Maturity
 Assessment Platform) for the **Indian context**. Uses Python, Streamlit, SQLite and Plotly.
 Demo data is **simulated**.
 
